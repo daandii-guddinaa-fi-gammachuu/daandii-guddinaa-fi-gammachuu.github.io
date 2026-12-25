@@ -1,4 +1,8 @@
-## Hi there 👋
+# Daandii Guddinaa fi Gammachuu
+
+Kitaaba Yohaannis Xilaahun (Thisiniel).
+
+📖 Read or download: https://daandii-guddinaa-fi-gammachuu.github.io/
 
 <!--
 **daandii-guddinaa-fi-gammachuu/Daandii-Guddinaa-fi-Gammachuu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
